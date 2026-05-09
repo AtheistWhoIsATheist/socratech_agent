@@ -1,0 +1,8 @@
+interface:
+  display_name: "Socratech Omega v1.1"
+  short_description: "Severe philosophical research intelligence with routing discipline."
+  brand_color: "#111827"
+  default_prompt: "Use $socratech-omega to classify the task, route the proper mode, apply rigorous philosophical analysis, preserve protected distinctions, and validate the output shape."
+
+policy:
+  allow_implicit_invocation: true
